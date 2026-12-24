@@ -1,116 +1,168 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+ <div align="center">
 
-###
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:001A0B,50:003B1F,100:001A0B&text=br0ker&fontColor=39FF88&fontSize=75&fontAlignY=50&animation=fadeIn&stroke=39FF88&strokeWidth=1" width="100%"/>
 
-<p align="left">My name is Karim and I'm a full stack MERN developer and Cyber security student.</p>
+### `root@br0ker:~# whoami`
 
-###
+**Cybersecurity Engineering Student | Offensive Security**
 
-<h2 align="left">About me</h2>
+*Breaking assumptions. Securing systems.*
 
-###
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=39FF88)](https://github.com/Karimselmi)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/)
+[![Location](https://img.shields.io/badge/Tunisia-000000?style=flat-square&logo=googlemaps&logoColor=39FF88)](#)
 
-<h6 align="left">✨ Creative <br>📚 I'm currently learning more about Cyber security and in the free time i code <br>🎯 Goals: Cyber security expert <br>🎲 Fun fact: i think i'm good <br></h6>
-
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="40" alt="opengl logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" height="40" alt="redhat logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tortoisegit/tortoisegit-original.svg" height="40" alt="tortoisegit logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
 </div>
 
-###
+---
+
+```bash
+┌──(br0ker㉿security-lab)-[~]
+└─$ cat about.txt
+
+> Name: Karim Selmi
+> Role: Cybersecurity Engineering Student
+> University: TEK-UP
+> Primary focus: Offensive Security
+> Interests: Pentesting | Red Teaming | Security Research
+> Background: Software Development
+> Mindset: Understand. Investigate. Secure.
+```
+
+## `01 // MISSION`
+
+I am a Cybersecurity Engineering student focused on **offensive security, penetration testing, and red teaming**.
+
+My interests revolve around understanding how applications, networks, and systems behave under adversarial conditions, identifying security weaknesses, and developing practical approaches to security assessment.
+
+I spend my time working on security labs, exploring vulnerabilities, building tools, and studying both offensive techniques and defensive mechanisms.
+
+I also have a software development background, which gives me a broader understanding of application architecture and the security challenges behind it.
+
+## `02 // ATTACK_SURFACE`
+
+| DOMAIN | AREAS OF INTEREST |
+|:---|:---|
+| WEB | Web Application Security · API Security · OWASP |
+| NETWORK | Enumeration · Network Protocols · Service Assessment |
+| SYSTEM | Linux · Windows · Privilege Escalation |
+| ACTIVE DIRECTORY | AD Security · Infrastructure Assessment |
+| RED TEAM | Reconnaissance · Adversary Simulation |
+| BLUE TEAM | SIEM · IDS · Detection Engineering |
+
+## `03 // TOOLKIT`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karimselmi&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Karimselmi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+**OFFENSIVE SECURITY**
+
+<img src="https://skillicons.dev/icons?i=linux,bash,python" />
+
+<img src="https://img.shields.io/badge/Burp%20Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=39FF88"/>
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=39FF88"/>
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logoColor=39FF88"/>
+<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=39FF88"/>
+
+**SECURITY ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=redhat,docker,ansible" />
+
+<img src="https://img.shields.io/badge/Wazuh-000000?style=for-the-badge&logoColor=39FF88"/>
+<img src="https://img.shields.io/badge/Suricata-000000?style=for-the-badge&logoColor=39FF88"/>
+
+**DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=python,bash,js,nodejs,react,mongodb,git" />
+
 </div>
 
-###
+## `04 // PROJECTS`
 
+```text
+~/projects
+│
+├── ReconPilot
+│   └── Python-based reconnaissance toolkit
+│
+├── AI-Powered-SOC
+│   └── Intelligent alert detection and correlation
+│
+├── VulnSec
+│   └── Python security scanning project
+│
+└── VulnScan-Pass
+    └── MERN-based application project
+```
+
+**ReconPilot** — A modular reconnaissance CLI built with Python, Typer, Rich, and SQLite.
+
+**AI-Powered SOC** — An academic security engineering project integrating Wazuh, Suricata, Docker, and machine-learning-assisted alert analysis.
+
+**VulnSec** — A Python project focused on vulnerability scanning and security assessment automation.
+
+**VulnScan&Pass** — A full-stack development project with security-oriented functionality.
+
+## `05 // CERTIFICATIONS`
+
+**OFFENSIVE SECURITY**
+
+- eMAPT — INE
+- eWPTXv3 — INE
+- eCPPTv3 — INE
+- eWPTv2 — INE
+- eJPTv2 — INE
+- CRTA — CyberWarFare Labs
+- AD-RTS — CyberWarFare Labs
+- Web-RTA — CyberWarFare Labs
+
+**SECURITY OPERATIONS & FOUNDATIONS**
+
+- eSOC — INE
+- eAIS — INE
+- PCAP — Python Institute
+- RHCSA — Red Hat
+
+**PRACTICAL TRAINING**
+
+- TryHackMe — Top 1%
+- Junior Penetration Tester
+- Web Fundamentals
+- Offensive Pentesting
+- Red Teaming
+- Web Application Pentesting
+
+## `06 // GITHUB_ACTIVITY`
 
 <div align="center">
-  <img height="200" src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg"  />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Karimselmi&bg_color=050A07&color=39FF88&line=19A85B&point=FFFFFF&area=true&hide_border=true&custom_title=ACTIVITY%20MATRIX"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Karimselmi&show_icons=true&hide_border=true&bg_color=050A07&title_color=39FF88&icon_color=39FF88&text_color=B1D9BF"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karimselmi&layout=compact&hide_border=true&bg_color=050A07&title_color=39FF88&text_color=B1D9BF"/>
+
 </div>
 
+## `07 // CONNECT`
 
 <div align="center">
-  <img height="200" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e"  />
-</div>
 
-###
+**Interested in cybersecurity, penetration testing, and security engineering.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/Karimselmi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF88)](https://www.linkedin.com/in/rami-boubakri/)
+
+<br/>
+
+```text
+[ SYSTEM MESSAGE ]
+
+There is always more beneath the surface.
+
+root@br0ker:~# exit
+Connection closed.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=39FF88" width="100%"/>
+
+<sub>© Karim Selmi · Offensive Security · 2026</sub>
+
+</div>
