@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=190&color=0:080000,30:280000,60:550000,100:100000&text=br0ker&fontColor=FF3030&fontSize=85&fontAlignY=48&animation=twinkling&stroke=FF2020&strokeWidth=2](https://capsule-render.vercel.app/api?type=venom\&height=190\&color=0:080000,30:280000,60:550000,100:100000\&text=br0ker\&fontColor=FF3030\&fontSize=85\&fontAlignY=48\&animation=twinkling\&stroke=FF2020\&strokeWidth=2)"/>
 
