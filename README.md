@@ -3,7 +3,7 @@
 
 <p align="center">
 <a href="https://github.com/Karimselmi">GitHub</a> |
-<a href="https://www.linkedin.com/in/rami-boubakri/">LinkedIn</a> |
+<a href="https://www.linkedin.com/in/karim-selmi/">LinkedIn</a> |
 <a href="#-certification-vault">Certifications</a>
 </p>
 
